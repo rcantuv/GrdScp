@@ -209,8 +209,8 @@ assignments = {
       "title": "Homework 5",
       "course": "COMPSCI 152-LEC-001",
       "dueDate": "2026-12-02T23:59:00",
-      "link": "https://www.gradescope.com/courses/1364686",
-      "submitted": false
+      "link": "https://www.gradescope.com/courses/1364686/assignments/9072736/submissions/453152466",
+      "submitted": true
     },
     {
       "title": "Lab 6: Directed (code submission only)",
