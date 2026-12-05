@@ -88,8 +88,8 @@ assignments = {
       "title": "Final Project Report",
       "course": "C191A Fall 2026",
       "dueDate": "2026-12-04T23:59:00",
-      "link": "https://www.gradescope.com/courses/1370903",
-      "submitted": false
+      "link": "https://www.gradescope.com/courses/1370903/assignments/9160988/submissions/453982512",
+      "submitted": true
     }
   ],
   "COMPSCI 152-LEC-001": [
