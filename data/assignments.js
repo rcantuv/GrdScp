@@ -90,6 +90,13 @@ assignments = {
       "dueDate": "2026-12-04T23:59:00",
       "link": "https://www.gradescope.com/courses/1370903/assignments/9160988/submissions/453982512",
       "submitted": true
+    },
+    {
+      "title": "Final Project Poster",
+      "course": "C191A Fall 2026",
+      "dueDate": "2026-12-07T17:00:00",
+      "link": "https://www.gradescope.com/courses/1370903",
+      "submitted": false
     }
   ],
   "COMPSCI 152-LEC-001": [
@@ -222,28 +229,28 @@ assignments = {
     {
       "title": "Lab 6: Directed (code submission only)",
       "course": "COMPSCI 152-LEC-001",
-      "dueDate": "2026-12-06T23:59:00",
+      "dueDate": "2026-12-08T23:59:00",
       "link": "https://www.gradescope.com/courses/1364686/assignments/9081319/submissions/454155206",
       "submitted": true
     },
     {
       "title": "Lab 6: Open-Ended (code submission only)",
       "course": "COMPSCI 152-LEC-001",
-      "dueDate": "2026-12-06T23:59:00",
+      "dueDate": "2026-12-08T23:59:00",
       "link": "https://www.gradescope.com/courses/1364686/assignments/9081333/submissions/454218586",
       "submitted": true
     },
     {
       "title": "Lab 6: Competition (code submission only)",
       "course": "COMPSCI 152-LEC-001",
-      "dueDate": "2026-12-06T23:59:00",
+      "dueDate": "2026-12-08T23:59:00",
       "link": "https://www.gradescope.com/courses/1364686/assignments/9081335/submissions/454156537",
       "submitted": true
     },
     {
       "title": "Lab 6: Open-ended (Report)",
       "course": "COMPSCI 152-LEC-001",
-      "dueDate": "2026-12-06T23:59:00",
+      "dueDate": "2026-12-08T23:59:00",
       "link": "https://www.gradescope.com/courses/1364686",
       "submitted": false
     }
