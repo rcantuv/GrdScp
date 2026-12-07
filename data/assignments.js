@@ -95,8 +95,8 @@ assignments = {
       "title": "Final Project Poster",
       "course": "C191A Fall 2026",
       "dueDate": "2026-12-07T17:00:00",
-      "link": "https://www.gradescope.com/courses/1370903",
-      "submitted": false
+      "link": "https://www.gradescope.com/courses/1370903/assignments/9166479/submissions/454518883",
+      "submitted": true
     }
   ],
   "COMPSCI 152-LEC-001": [
