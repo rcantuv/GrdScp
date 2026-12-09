@@ -251,7 +251,7 @@ assignments = {
       "title": "Lab 6: Competition (code submission only)",
       "course": "COMPSCI 152-LEC-001",
       "dueDate": "2026-12-08T23:59:00",
-      "link": "https://www.gradescope.com/courses/1364686/assignments/9081335/submissions/454156537",
+      "link": "https://www.gradescope.com/courses/1364686/assignments/9081335/submissions/455088122",
       "submitted": true
     },
     {
