@@ -102,8 +102,8 @@ assignments = {
       "title": "Final Project Assingment #3: Preparing for the Poster Session with AI",
       "course": "C191A Fall 2026",
       "dueDate": "2026-12-10T17:00:00",
-      "link": "https://www.gradescope.com/courses/1370903",
-      "submitted": false
+      "link": "https://www.gradescope.com/courses/1370903/assignments/9179982/submissions/455787641",
+      "submitted": true
     }
   ],
   "COMPSCI 152-LEC-001": [
