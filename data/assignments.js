@@ -257,9 +257,9 @@ assignments = {
     {
       "title": "Lab 6: Open-ended (Report)",
       "course": "COMPSCI 152-LEC-001",
-      "dueDate": "2026-12-08T23:59:00",
-      "link": "https://www.gradescope.com/courses/1364686",
-      "submitted": false
+      "dueDate": "2026-12-11T23:59:00",
+      "link": "https://www.gradescope.com/courses/1364686/assignments/9112193/submissions/456157632",
+      "submitted": true
     }
   ],
   "MATH 185-LEC-005": []
