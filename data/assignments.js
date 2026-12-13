@@ -222,7 +222,7 @@ assignments = {
     {
       "title": "Lab 5: Open-ended (Report)",
       "course": "COMPSCI 152-LEC-001",
-      "dueDate": "2026-11-16T23:59:00",
+      "dueDate": "2026-11-19T23:59:00",
       "link": "https://www.gradescope.com/courses/1364686/assignments/9022658/submissions/449492265",
       "submitted": true
     },
